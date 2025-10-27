@@ -1,0 +1,38 @@
+<div style="margin-bottom: 10px;">
+  <input
+    type="text"
+    placeholder="Search by name..."
+    [(ngModel)]="searchText"
+    (keyup.enter)="filterData()"
+    style="padding: 6px; width: 250px;"
+  />
+</div>
+
+<table border="1" style="width: 60%; text-align: left; border-collapse: collapse;">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Income</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (item of filteredList; track item.id) {
+      <tr>
+        <td>{{ item.name }}</td>
+        <td>{{ item.age }}</td>
+        <td>{{ item.income }}</td>
+        <td>
+          @if (item.age >= 18 && item.income >= 3000) {
+            <button (click)="applyCreditCard(item.id)">PASS</button>
+          } @else {
+            <span>FAIL</span>
+          }
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>
+
+
