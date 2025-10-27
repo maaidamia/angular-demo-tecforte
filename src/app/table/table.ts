@@ -33,3 +33,26 @@ export class TableComponent {
     }
   }
 }
+
+/* import { CommonModule } from '@angular/common';
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-table',
+  standalone: true, 
+  imports: [CommonModule],
+  templateUrl: './table.html',
+  styleUrls: ['./table.css']
+
+})
+export class TableComponent {
+  dataList = [
+    { id: 1, name: 'John Doe', age: 20, income: 1000 },
+    { id: 2, name: 'James Foo', age: 25, income: 3500 }
+  ];
+
+  applyCreditCard(id: number) {
+    console.log('Applied credit card for ID:', id);
+  }
+}
+ */
